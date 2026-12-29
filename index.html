@@ -123,6 +123,8 @@ ol.list li.hl{background:var(--butter);color:var(--ink);border-radius:8px;border
   .card{padding:18px}
   .big{font-size:54px}
 }
+.hero{display:block;width:100%;max-width:420px;height:auto;margin:0 auto 6px}
+@media (orientation:landscape) and (max-height:560px){.hero{max-height:120px}}
 </style>
 </head>
 <body>
@@ -133,6 +135,7 @@ ol.list li.hl{background:var(--butter);color:var(--ink);border-radius:8px;border
 <div class="overlay" id="menu">
   <div class="wrap">
     <section>
+      <svg class="hero" viewBox="0 0 360 172" aria-hidden="true"><path d="M180 0v18" stroke="#9aa3c7" stroke-width="2"/><circle cx="180" cy="40" r="22" fill="#cfd8ff"/><path d="M160 32h40M158 42h44M161 52h38M170 21q-10 19 0 38M180 18v44M190 21q10 19 0 38" stroke="#8a94c4" stroke-width="1.5" fill="none"/><rect x="20" y="140" width="44" height="13" rx="3" fill="#ffc93c" opacity=".55"/><rect x="20" y="155" width="44" height="13" rx="3" fill="#f05a45" opacity=".55"/><rect x="66" y="140" width="44" height="13" rx="3" fill="#f05a45" opacity=".55"/><rect x="66" y="155" width="44" height="13" rx="3" fill="#4fc3f7" opacity=".55"/><rect x="112" y="140" width="44" height="13" rx="3" fill="#4fc3f7" opacity=".55"/><rect x="112" y="155" width="44" height="13" rx="3" fill="#7ee0a1" opacity=".55"/><rect x="158" y="140" width="44" height="13" rx="3" fill="#7ee0a1" opacity=".55"/><rect x="158" y="155" width="44" height="13" rx="3" fill="#ffc93c" opacity=".55"/><rect x="204" y="140" width="44" height="13" rx="3" fill="#ffc93c" opacity=".55"/><rect x="204" y="155" width="44" height="13" rx="3" fill="#f05a45" opacity=".55"/><rect x="250" y="140" width="44" height="13" rx="3" fill="#f05a45" opacity=".55"/><rect x="250" y="155" width="44" height="13" rx="3" fill="#4fc3f7" opacity=".55"/><rect x="296" y="140" width="44" height="13" rx="3" fill="#4fc3f7" opacity=".55"/><rect x="296" y="155" width="44" height="13" rx="3" fill="#7ee0a1" opacity=".55"/><g transform="translate(118 88)" stroke-linecap="round"><path d="M-7 30L-18 56M7 30L16 56" stroke="#fff3d9" stroke-width="9" fill="none"/><path d="M-14 4L-32-16M14 4L30 18" stroke="#ffd2b0" stroke-width="8" fill="none"/><rect x="-16" y="-2" width="32" height="36" rx="13" fill="#f05a45"/><circle cy="-22" r="21" fill="#ffd2b0"/><path d="M-22-24C-22-52 22-52 22-24C10-36-8-38-22-24Z" fill="#4b3a78"/><circle cx="-8" cy="-20" r="3" fill="#1d2540"/><circle cx="8" cy="-20" r="3" fill="#1d2540"/><path d="M-7-12Q0-5 7-12" stroke="#1d2540" stroke-width="2.5" fill="none"/><circle cx="-13" cy="-13" r="3.500" fill="#ff8fa3"/><circle cx="13" cy="-13" r="3.500" fill="#ff8fa3"/></g><g transform="translate(242 88)" stroke-linecap="round"><path d="M-7 30L-18 56M7 30L16 56" stroke="#fff3d9" stroke-width="9" fill="none"/><path d="M-14 4L-30 18M14 4L32-16" stroke="#ffd2b0" stroke-width="8" fill="none"/><rect x="-16" y="-2" width="32" height="36" rx="13" fill="#4fc3f7"/><circle cy="-22" r="21" fill="#ffd2b0"/><path d="M-22-24C-22-52 22-52 22-24C10-36-8-38-22-24Z" fill="#4b3a78"/><circle cx="-8" cy="-20" r="3" fill="#1d2540"/><circle cx="8" cy="-20" r="3" fill="#1d2540"/><path d="M-7-12Q0-5 7-12" stroke="#1d2540" stroke-width="2.5" fill="none"/><circle cx="-13" cy="-13" r="3.500" fill="#ff8fa3"/><circle cx="13" cy="-13" r="3.500" fill="#ff8fa3"/></g><g transform="translate(38 42) rotate(-90)"><path d="M0-18L17 1H7v16H-7V1h-17z" fill="#f05a45" stroke="#fff3d9" stroke-width="3" stroke-linejoin="round"/></g><g transform="translate(48 104) rotate(180)"><path d="M0-18L17 1H7v16H-7V1h-17z" fill="#4fc3f7" stroke="#fff3d9" stroke-width="3" stroke-linejoin="round"/></g><g transform="translate(322 42) rotate(90)"><path d="M0-18L17 1H7v16H-7V1h-17z" fill="#7ee0a1" stroke="#fff3d9" stroke-width="3" stroke-linejoin="round"/></g><g transform="translate(312 104) rotate(0)"><path d="M0-18L17 1H7v16H-7V1h-17z" fill="#ffc93c" stroke="#fff3d9" stroke-width="3" stroke-linejoin="round"/></g></svg>
       <h1>Vũ Điệu <span>Mũi Tên</span></h1>
       <p class="lead">Nhấn khi mũi tên sắp chạm vạch, theo nhịp nhạc disco.</p>
       <div class="label">Chế độ</div>
@@ -1580,5 +1583,6 @@ window.STAR_CFG = {score:'#endScore',marks:[1500,3500]};
   }, 300);
 })();
 </script>
+<script>(()=>{const h=document.querySelector('.hero'),c=document.querySelectorAll('#menu .wrap>section'),q=matchMedia('(orientation:landscape) and (max-height:560px)'),f=()=>c[q.matches?1:0].prepend(h);q.addEventListener('change',f);f()})()</script>
 </body>
 </html>
